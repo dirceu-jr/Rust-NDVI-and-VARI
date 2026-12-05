@@ -1,0 +1,11 @@
+[package]
+name = "rust-vari-ndvi"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "rust-vari-ndvi"
+path = "rust-vari-ndvi.rs"
+
+[dependencies]
+libvips = "=1.7.0"
